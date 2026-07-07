@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(180deg,#6a5cff,#b23be0);
+    padding:20px;
+}
+
+.List-Body{
+    width:550px;
+    height: 550px;
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+.Top-Bar{
+    margin-bottom:20px;
+}
+
+.Heading{
+    font-size:2rem;
+    font-weight:bold;
+    color:#333;
+}
+
+.List-Input{
+    display:flex;
+    margin-bottom:25px;
+}
+
+.inputBar{
+    flex:1;
+    padding:12px 15px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+    min-width: 500px;
+}
+
+
+.Add{
+    position: relative;
+    padding:12px 22px;
+    border:none;
+    border-radius:10px;
+    background:hsla(29, 86%, 55%, 0.796);
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    right: 70px;
+}
+
+.Add:hover{
+    background:rgb(239, 137, 42);
+    transform:translateY(-2px);
+}
+
+.Add:active{
+    transform:scale(.96);
+}
+.List-Items{
+    position: relative;
+}
+
+.List-Items ul{
+    list-style:none;
+}
+
+.List-Items li{
+    background:#ffffff;
+    margin-bottom:12px;
+    padding:14px 18px;
+    border-radius:10px;
+    font-size:17px;
+    color:#333;
+    cursor:pointer;
+    position: relative;
+}
+
+
+.List-Items li:last-child{
+    margin-bottom:0;
+}
+.completed{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+.List-Items li span{
+    color: black;
+    position: absolute;
+    right: 0;
+    top : 10px;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+}
+.List-Items span:hover {
+    color: #ff3333;
+}
